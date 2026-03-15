@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ChatApp.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ChatApp.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ChatApp.API.props",
+      "PackagePath": "build\\ChatApp.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ChatApp.API.props",
+      "PackagePath": "buildMultiTargeting\\ChatApp.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ChatApp.API.props",
+      "PackagePath": "buildTransitive\\ChatApp.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

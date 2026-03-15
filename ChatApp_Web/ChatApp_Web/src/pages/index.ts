@@ -1,0 +1,6 @@
+export { default as LoginPage } from './LoginPage'
+export { default as RegisterPage } from './RegisterPage'
+export { default as OtpPage } from './OtpPage'
+export { default as ChatPage } from './ChatPage'
+export { default as ProfilePage } from './ProfilePage'
+export { default as NotFoundPage } from './NotFoundPage'

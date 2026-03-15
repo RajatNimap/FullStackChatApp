@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "LeALjN0HF96INBCsS87/eTECUeBeqtIAKm1GFfptXAg=",
+  "Source": "ChatApp.API",
+  "BasePath": "_content/ChatApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ChatApp.API\\wwwroot",
+      "Source": "ChatApp.API",
+      "ContentRoot": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\",
+      "BasePath": "_content/ChatApp.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg",
+      "SourceId": "ChatApp.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\",
+      "BasePath": "_content/ChatApp.API",
+      "RelativePath": "uploads/7a0a2da5-6339-4b7a-b846-d3ab09ee11aa#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0h0sxcll8c",
+      "Integrity": "ZPIQVi6VSmVx/jRdA7CCBeTegQs1cl5bGIeeEHxBCNw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.0h0sxcll8c.jpg",
+      "AssetFile": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1436024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZPIQVi6VSmVx/jRdA7CCBeTegQs1cl5bGIeeEHxBCNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 15 Mar 2026 12:12:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0h0sxcll8c"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZPIQVi6VSmVx/jRdA7CCBeTegQs1cl5bGIeeEHxBCNw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg",
+      "AssetFile": "C:\\Users\\Rajat Pandit\\Downloads\\ChatApp_Backend\\ChatApp_Backend\\ChatApp.API\\wwwroot\\uploads\\7a0a2da5-6339-4b7a-b846-d3ab09ee11aa.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1436024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZPIQVi6VSmVx/jRdA7CCBeTegQs1cl5bGIeeEHxBCNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 15 Mar 2026 12:12:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZPIQVi6VSmVx/jRdA7CCBeTegQs1cl5bGIeeEHxBCNw="
+        }
+      ]
+    }
+  ]
+}
